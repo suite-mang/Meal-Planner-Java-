@@ -1,0 +1,17 @@
+type: edu
+files:
+  - name: src/mealplanner/Main.java
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: test/MealPlannerTests.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/318/stages/1784/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 09 Dec 2026 13:33:45 UTC"
+record: -1
